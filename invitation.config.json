@@ -88,32 +88,44 @@
       "showItinerary": true,
       "itinerary": [
         {
-          "time": "19:00 HRS",
-          "event": "Ceremonia Religiosa"
+          "time": "18:00 HRS",
+          "event": "Misa de Graduación"
         },
         {
-          "time": "21:00 HRS",
-          "event": "Recepción"
+          "time": "20:00 HRS",
+          "event": "Recepción en Salón"
         },
         {
-          "time": "21:00 - 22:00 HRS",
-          "event": "Cocteles"
+          "time": "20:00 HRS",
+          "event": "Música con DJ"
         },
         {
-          "time": "22:30 HRS",
-          "event": "Cena (3 tiempos)"
+          "time": "21:30 HRS",
+          "event": "Cena 3 tiempos"
         },
         {
-          "time": "23:00 HRS",
-          "event": "Apertura de Pista"
+          "time": "22:00 HRS",
+          "event": "Pase de Lista"
         },
         {
-          "time": "01:00 HRS",
+          "time": "22:10 HRS",
+          "event": "Palabras de Honor"
+        },
+        {
+          "time": "22:15 HRS",
+          "event": "Brindis"
+        },
+        {
+          "time": "22:15",
+          "event": "Fiesta"
+        },
+        {
+          "time": "23:00 - 00:00 HRS",
+          "event": "Cabina de Fotos"
+        },
+        {
+          "time": "01:00 - 02:00 HRS",
           "event": "Música Banda"
-        },
-        {
-          "time": "03:00 HRS",
-          "event": "Fin del evento"
         }
       ]
     },
