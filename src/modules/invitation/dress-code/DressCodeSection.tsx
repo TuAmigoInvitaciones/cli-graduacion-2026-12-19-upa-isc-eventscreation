@@ -1,30 +1,10 @@
 import React from 'react'
-import { motion, type Variants } from 'framer-motion'
+import { motion } from 'framer-motion'
 import { useInvitationConfig } from '@/common/hooks'
 import dressCodeIcon from '@/assets/images/icons/dress-code.webp'
 import { SectionHeader } from '@/common/components/section-header/SectionHeader'
 
 const FLUID_EASE = [0.22, 1, 0.36, 1] as [number, number, number, number]
-
-const swatchContainerVariants: Variants = {
-    hidden: {},
-    visible: {
-        transition: {
-            staggerChildren: 0.12,
-            delayChildren: 0.35,
-        },
-    },
-}
-
-const swatchVariants: Variants = {
-    hidden: { opacity: 0, scale: 0.6, y: 15 },
-    visible: {
-        opacity: 1,
-        scale: 1,
-        y: 0,
-        transition: { duration: 0.7, ease: FLUID_EASE },
-    },
-}
 
 export const DressCodeSection: React.FC = () => {
     const { sections } = useInvitationConfig()
@@ -104,29 +84,6 @@ export const DressCodeSection: React.FC = () => {
                     >
                         Traje oscuro o esmoquin para caballeros & vestido largo de gala para damas.
                     </motion.p>
-
-                    <div className="dress-code-palette">
-                        <motion.div
-                            className="dress-code-palette__swatches"
-                            variants={swatchContainerVariants}
-                            initial="hidden"
-                            whileInView="visible"
-                            viewport={{ once: true, margin: '-10% 0px' }}
-                        >
-                            <motion.div className="dress-code-swatch" variants={swatchVariants}>
-                                <span className="dress-code-swatch__circle dress-code-swatch__circle--sage" style={{ backgroundColor: "#829B8E" }} />
-                            </motion.div>
-                            <motion.div className="dress-code-swatch" variants={swatchVariants}>
-                                <span className="dress-code-swatch__circle dress-code-swatch__circle--beige" style={{ backgroundColor: "#CB9D6A" }} />
-                            </motion.div>
-                            <motion.div className="dress-code-swatch" variants={swatchVariants}>
-                                <span className="dress-code-swatch__circle dress-code-swatch__circle--blue" />
-                            </motion.div>
-                            <motion.div className="dress-code-swatch" variants={swatchVariants}>
-                                <span className="dress-code-swatch__circle dress-code-swatch__circle--rose" />
-                            </motion.div>
-                        </motion.div>
-                    </div>
                 </motion.div>
             </div>
         </section>
