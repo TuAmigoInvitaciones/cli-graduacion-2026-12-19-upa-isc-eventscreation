@@ -209,7 +209,22 @@
         line-height: 1.75;
         color: vars.$color-text-600;
         font-style: italic;
-        margin: 1.8rem 0;
+        margin: 1.8rem 0 1.4rem;
         max-width: 92%;
+    }
+
+    &__school-logo {
+        width: 4rem;
+        height: 4rem;
+        border-radius: 50%;
+        object-fit: cover;
+        display: block;
+        margin: 0 auto 1.6rem;
+        filter: drop-shadow(0 0.3rem 0.8rem rgba(vars.$color-primary-900, 0.12));
+
+        @include mix.respondToMin('xs') {
+            width: 4.4rem;
+            height: 4.4rem;
+        }
     }
 }

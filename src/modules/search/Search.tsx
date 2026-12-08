@@ -4,6 +4,7 @@ import { InfoIcon } from '@phosphor-icons/react'
 import { useInvitationConfig, useModal } from '@/common/hooks'
 import { MODAL_NAMES } from '@/store/ui/modal.slice'
 import { SearchForm } from './components/SearchForm'
+import companyLogo from '@/assets/images/icons/company_logo.webp'
 
 const FLUID_EASE = [0.22, 1, 0.36, 1] as [number, number, number, number]
 
@@ -52,6 +53,12 @@ export const Search: React.FC = () => {
                     </footer>
                 )}
             </motion.div>
+
+            <img
+                src={companyLogo}
+                alt="Events Creations"
+                className="search-fixed-company-logo"
+            />
         </main>
     )
 }

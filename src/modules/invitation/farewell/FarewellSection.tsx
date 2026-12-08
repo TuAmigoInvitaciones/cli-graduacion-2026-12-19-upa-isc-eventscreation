@@ -4,6 +4,7 @@ import confetti from 'canvas-confetti'
 import { useInvitationConfig } from '@/common/hooks'
 import bg from '@/assets/images/backgrounds/rsvp.jpeg'
 import marco from '@/assets/images/icons/marco.webp'
+import companyLogo from '@/assets/images/icons/company_logo.webp'
 
 const FLUID_EASE = [0.22, 1, 0.36, 1] as [number, number, number, number]
 
@@ -113,6 +114,14 @@ export const FarewellSection: React.FC = () => {
                                         {eventDate}
                                     </motion.span>
                                 )}
+
+                                <motion.div className="farewell__company-logo" variants={textLineVariants}>
+                                    <img
+                                        src={companyLogo}
+                                        alt="Events Creations"
+                                        className="farewell__company-logo-img"
+                                    />
+                                </motion.div>
                             </motion.div>
                         </motion.div>
                     </div>

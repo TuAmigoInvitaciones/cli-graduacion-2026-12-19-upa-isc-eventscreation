@@ -4,6 +4,7 @@ import { motion, type Variants } from 'framer-motion'
 import bg from '@/assets/images/backgrounds/rsvp.jpeg'
 import { ArrowUpRightIcon } from '@phosphor-icons/react'
 import logo from '@/assets/images/icons/logo.svg'
+import companyLogo from '@/assets/images/icons/company_logo.webp'
 import { useDrawer, useInvitationConfig } from '@/common/hooks'
 import { DRAWER_NAMES, type DrawerName } from '@/store/ui/drawer.slice'
 
@@ -111,6 +112,11 @@ export const GraduatesSection: React.FC = () => {
                                     <p className="graduates__school-message">
                                         Hoy celebramos con profundo orgullo la culminación de años de esfuerzo, constancia y pasión por el conocimiento. Que cada meta alcanzada sea el impulso para transformar el mundo con ética, talento y excelencia.
                                     </p>
+                                    <img
+                                        src={companyLogo}
+                                        alt="Events Creations"
+                                        className="graduates__school-logo"
+                                    />
                                     <div className="graduates__career-divider graduates__school-divider" />
                                 </motion.div>
                             )}

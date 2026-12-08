@@ -329,3 +329,23 @@
         margin: 0;
     }
 }
+
+.search-fixed-company-logo {
+    position: fixed;
+    bottom: 2.2rem;
+    right: 2.2rem;
+    width: 6.2rem;
+    height: 6.2rem;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    z-index: 10;
+    pointer-events: none;
+    user-select: none;
+    filter: drop-shadow(0 0.5rem 1.4rem rgba(0, 0, 0, 0.4));
+
+    @include mix.respondToMin('xs') {
+        width: 7.2rem;
+        height: 7.2rem;
+    }
+}

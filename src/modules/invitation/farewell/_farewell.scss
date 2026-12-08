@@ -149,6 +149,27 @@
             letter-spacing: 0.2em;
         }
     }
+
+    &__company-logo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 1rem;
+    }
+
+    &__company-logo-img {
+        width: 4.8rem;
+        height: 4.8rem;
+        border-radius: 50%;
+        object-fit: cover;
+        display: block;
+        filter: drop-shadow(0 0.4rem 1rem rgba(vars.$color-primary-900, 0.14));
+
+        @include mix.respondToMin('xs') {
+            width: 5.4rem;
+            height: 5.4rem;
+        }
+    }
 }
 
 .invitation-footer {

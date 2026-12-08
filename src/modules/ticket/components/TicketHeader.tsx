@@ -1,6 +1,7 @@
 import React from 'react'
 import { CalendarBlankIcon, MapPinIcon } from '@phosphor-icons/react'
 import { useInvitationConfig } from '@/common/hooks'
+import companyLogo from '@/assets/images/icons/company_logo.webp'
 
 export const TicketHeader: React.FC = () => {
     const { sections } = useInvitationConfig()
@@ -17,6 +18,14 @@ export const TicketHeader: React.FC = () => {
 
     return (
         <header className="ticket__header">
+            <div className="ticket__company-logo">
+                <img
+                    src={companyLogo}
+                    alt="Events Creations"
+                    className="ticket__company-logo-img"
+                />
+            </div>
+
             <div className="ticket__event-title">
                 {subtitle && <span className="ticket__event-subtitle">{subtitle}</span>}
                 {title && <h2 className="ticket__couple-names">{title}</h2>}

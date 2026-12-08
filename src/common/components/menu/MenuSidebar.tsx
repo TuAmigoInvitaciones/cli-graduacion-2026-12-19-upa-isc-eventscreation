@@ -17,6 +17,7 @@ import { Button } from '@/common/components/button/Button'
 import type { MenuSidebarProps } from '@/common/types'
 import { APP_ROUTES } from '@/router/routes'
 import logo from '@/assets/images/icons/logo.svg'
+import companyLogo from '@/assets/images/icons/company_logo.webp'
 
 interface SectionItem {
     label: string
@@ -145,6 +146,14 @@ export const MenuSidebar: React.FC<MenuSidebarProps> = ({
                             </ul>
                         </div>
                     )}
+
+                    <div className="menu-sidebar__company-logo">
+                        <img
+                            src={companyLogo}
+                            alt="Events Creations"
+                            className="menu-sidebar__company-logo-img"
+                        />
+                    </div>
                 </div>
 
                 {showFooter && (

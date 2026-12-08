@@ -594,6 +594,29 @@
         margin-top: 0.5rem;
     }
 
+    &__company-logo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 2.2rem;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(vars.$color-primary-700, 0.1);
+    }
+
+    &__company-logo-img {
+        width: 6.4rem;
+        height: 6.4rem;
+        border-radius: 50%;
+        object-fit: cover;
+        display: block;
+        filter: drop-shadow(0 0.4rem 1rem rgba(vars.$color-primary-900, 0.12));
+
+        @include mix.respondToMin('sm') {
+            width: 7.2rem;
+            height: 7.2rem;
+        }
+    }
+
     &__link-icon {
         color: vars.$color-secondary-600;
         display: inline-flex;
